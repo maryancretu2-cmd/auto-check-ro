@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cum funcționează verificarea VIN — AUTO CHECK RO</title>
+  <meta name="description" content="Află cum se decodează seria de șasiu VIN (ISO 3779), unde o găsești pe mașină și cum verifici gratuit istoricul în România." />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo"><span class="brand-mark">AC</span><span class="brand-text">AUTO CHECK <span>RO</span></span></a>
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html">Acasă</a>
+        <a href="cum-functioneaza.html" class="active">Cum funcționează</a>
+        <a href="despre.html">Despre noi</a>
+        <a href="contact.html">Contact</a>
+        <a href="termeni.html">Termeni</a>
+      </nav>
+      <a href="index.html#verificare-vin" class="nav-cta">Verifică VIN</a>
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Deschide meniul" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-kicker">Ghid tehnic VIN</span>
+        <h1>Cum funcționează <span style="color:var(--yellow-primary);">AUTO CHECK RO</span></h1>
+        <p>Explicăm pas cu pas cum decodăm seria de șasiu (17 caractere), de unde provin datele gratuite și cum poți completa verificarea pentru mașinile din România.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="prose-card">
+          <h2>1. Anatomia unei serii VIN (Standard ISO 3779)</h2>
+          <p>Fiecare autovehicul fabricat după 1981 are un cod unic format din 17 caractere alfanumerice (fără literele I, O și Q, pentru a evita confuzia cu cifrele 1 și 0). Acest cod este împărțit în trei secțiuni:</p>
+          <div class="vin-anatomy-grid">
+            <div class="vin-part-box">
+              <div class="vin-part-code">Poz. 1–3 • WMI</div>
+              <h3>Identificator Producător</h3>
+              <p>Indică regiunea geografică, țara de origine și constructorul (ex: WBA = BMW Germania, 5YJ = Tesla SUA, UU1 = Dacia România).</p>
+            </div>
+            <div class="vin-part-box">
+              <div class="vin-part-code">Poz. 4–9 • VDS</div>
+              <h3>Descriptor Vehicul</h3>
+              <p>Descrie modelul, caroseria, tipul motorului și sistemele de siguranță. Poziția 9 este cifra de control (obligatorie în America de Nord).</p>
+            </div>
+            <div class="vin-part-box">
+              <div class="vin-part-code">Poz. 10–17 • VIS</div>
+              <h3>Identificator Serial</h3>
+              <p>Poziția 10 codifică anul modelului, poziția 11 uzina de asamblare, iar pozițiile 12–17 reprezintă numărul unic de serie.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="prose-card">
+          <h2>2. Unde găsești seria VIN pe mașină?</h2>
+          <ul>
+            <li><strong>La baza parbrizului:</strong> în colțul din stânga jos (vizibil din exterior).</li>
+            <li><strong>Pe stâlpul ușii șoferului:</strong> pe eticheta constructorului sau plăcuța cu masele autorizate.</li>
+            <li><strong>Sub capotă / în compartimentul motor:</strong> ștanțată direct pe caroserie (oala amortizorului sau peretele despărțitor).</li>
+            <li><strong>În acte:</strong> în Cartea de Identitate a Vehiculului (CIV, rubrica E) și în Certificatul de Înmatriculare (talon).</li>
+          </ul>
+        </div>
+
+        <div class="prose-card">
+          <h2>3. Ce surse gratuite folosim și ce verifici suplimentar în România?</h2>
+          <p>AUTO CHECK RO interoghează gratuit în timp real:</p>
+          <ul>
+            <li><strong>NHTSA vPIC API:</strong> pentru marcă, model, an fabricație, motorizare, combustibil, transmisie, tracțiune, caroserie și sisteme de siguranță.</li>
+            <li><strong>NHTSA Recalls API:</strong> pentru campanii oficiale de rechemare în service emise de producător.</li>
+          </ul>
+          <p>Pentru că niciun serviciu gratuit din lume nu oferă acces la bazele de date ale asigurătorilor sau ale stațiilor ITP din Europa, îți recomandăm să completezi gratuit verificarea pentru mașinile din România pe <strong>rarom.ro</strong> (secțiunea „Istoric Vehicul”), unde poți vedea citirile reale ale odometrului de la ITP.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0;">
+        <span>© 2026 AUTO CHECK RO.</span>
+        <span><a href="index.html" style="color:var(--yellow-primary);">Verifică o serie VIN acum →</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

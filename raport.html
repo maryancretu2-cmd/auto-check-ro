@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raport Verificare VIN — AUTO CHECK RO</title>
+  <meta name="description" content="Raport tehnic complet generat gratuit după seria VIN pe AUTO CHECK RO." />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="report-page-body">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="AUTO CHECK RO Acasă">
+        <span class="brand-mark">AC</span>
+        <span class="brand-text">AUTO CHECK <span>RO</span></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Navigație principală">
+        <a href="index.html" data-i18n="nav_home">Acasă</a>
+        <a href="cum-functioneaza.html" data-i18n="nav_how">Cum funcționează</a>
+        <a href="despre.html" data-i18n="nav_about">Despre noi</a>
+        <a href="contact.html" data-i18n="nav_contact">Contact</a>
+        <a href="termeni.html" data-i18n="nav_terms">Termeni</a>
+      </nav>
+
+      <a href="index.html#verificare-vin" class="nav-cta" data-i18n="nav_other">Altă verificare</a>
+
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Deschide meniul" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <div class="report-hero-bar no-print">
+      <div class="container report-top-row">
+        <div>
+          <a href="index.html" data-i18n="back_home" style="color:var(--yellow-primary);font-weight:700;font-size:0.9rem;">← Înapoi la pagina principală</a>
+        </div>
+        <div class="report-actions">
+          <button type="button" class="btn btn-secondary btn-sm" id="btn-copy-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <span data-i18n="copy_link">Copiază link raport</span>
+          </button>
+          <button type="button" class="btn btn-primary btn-sm" id="btn-print-report">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+            <span data-i18n="download_pdf">Descarcă / Printează PDF</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="container" id="report-root">
+      <div class="loading-state">
+        <span class="status-badge badge-info">Se interoghează NHTSA API...</span>
+        <h2 style="margin-top:14px;">Decodăm seria de șasiu VIN</h2>
+        <p style="color:var(--text-secondary);margin-top:6px;">Preluăm datele tehnice și rechemările oficiale în timp real.</p>
+        <div class="scanner-bar"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0;">
+        <span>© 2026 AUTO CHECK RO • Raport generat gratuit prin NHTSA vPIC &amp; ISO 3779</span>
+        <span><a href="termeni.html" style="color:var(--yellow-primary);">Termeni &amp; limitări ale datelor</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+  <script type="module" src="js/report.js"></script>
+</body>
+</html>

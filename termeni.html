@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Termeni și Confidențialitate — AUTO CHECK RO</title>
+  <meta name="description" content="Termenii de utilizare și politica de confidențialitate a platformei gratuite AUTO CHECK RO." />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo"><span class="brand-mark">AC</span><span class="brand-text">AUTO CHECK <span>RO</span></span></a>
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html">Acasă</a>
+        <a href="cum-functioneaza.html">Cum funcționează</a>
+        <a href="despre.html">Despre noi</a>
+        <a href="contact.html">Contact</a>
+        <a href="termeni.html" class="active">Termeni</a>
+      </nav>
+      <a href="index.html#verificare-vin" class="nav-cta">Verifică VIN</a>
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Deschide meniul" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-kicker">Informații legale</span>
+        <h1>Termeni de utilizare și <span style="color:var(--yellow-primary);">confidențialitate</span></h1>
+        <p>Condițiile de utilizare a platformei gratuite AUTO CHECK RO și modul în care sunt procesate seriile VIN.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="prose-card">
+          <h2>1. Scop informativ și limitări ale datelor</h2>
+          <p>AUTO CHECK RO oferă acces gratuit la decodarea seriilor VIN prin intermediul serviciului public NHTSA vPIC și al standardului ISO 3779. Informațiile afișate au caracter strict informativ.</p>
+          <p>Nu garantăm că toate vehiculele (în special cele fabricate exclusiv pentru piața europeană sau asiatică) vor avea toate câmpurile tehnice completate în baza NHTSA. Verificați întotdeauna documentele oficiale ale mașinii (CIV, talon) și efectuați o inspecție tehnică înainte de cumpărare.</p>
+        </div>
+
+        <div class="prose-card" id="confidentialitate">
+          <h2>2. Politica de confidențialitate</h2>
+          <p>AUTO CHECK RO este o aplicație statică ce rulează direct în browserul dumneavoastră:</p>
+          <ul>
+            <li>Nu colectăm date personale, conturi de utilizator sau date de plată.</li>
+            <li>Seriile VIN introduse sunt trimise direct către API-ul public NHTSA (<code>vpic.nhtsa.dot.gov</code> și <code>api.nhtsa.gov</code>) pentru a obține datele tehnice și rechemările.</li>
+            <li>Istoricul căutărilor recente este stocat exclusiv local în browserul dvs. (<code>localStorage</code>) și poate fi șters oricând din setările browserului.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0;">
+        <span>© 2026 AUTO CHECK RO.</span>
+        <span><a href="index.html" style="color:var(--yellow-primary);">Acasă →</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — AUTO CHECK RO</title>
+  <meta name="description" content="Contactează echipa AUTO CHECK RO pentru sugestii, feedback sau raportarea unei erori de decodare VIN." />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo"><span class="brand-mark">AC</span><span class="brand-text">AUTO CHECK <span>RO</span></span></a>
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html">Acasă</a>
+        <a href="cum-functioneaza.html">Cum funcționează</a>
+        <a href="despre.html">Despre noi</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="termeni.html">Termeni</a>
+      </nav>
+      <a href="index.html#verificare-vin" class="nav-cta">Verifică VIN</a>
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Deschide meniul" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-kicker">Suport &amp; Feedback</span>
+        <h1>Contactează <span style="color:var(--yellow-primary);">AUTO CHECK RO</span></h1>
+        <p>Ai observat o eroare de traducere sau vrei să ne trimiți o sugestie? Completează formularul de mai jos.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width: 760px;">
+        <div class="prose-card">
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="contact-name">Numele tău</label>
+              <input type="text" id="contact-name" class="form-control" required placeholder="Ex: Andrei Popescu" />
+            </div>
+            <div class="form-group">
+              <label for="contact-topic">Subiect</label>
+              <select id="contact-topic" class="form-control">
+                <option value="Sugestie funcționalitate">Sugestie funcționalitate</option>
+                <option value="Raportare eroare decodare VIN">Raportare eroare decodare VIN</option>
+                <option value="Întrebare generală">Întrebare generală</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Mesaj</label>
+              <textarea id="contact-message" class="form-control" rows="5" required placeholder="Scrie mesajul tău aici..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Pregătește mesajul</button>
+          </form>
+          <div id="contact-status" style="margin-top:16px;font-size:0.94rem;color:var(--status-success);display:none;"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0;">
+        <span>© 2026 AUTO CHECK RO.</span>
+        <span><a href="index.html" style="color:var(--yellow-primary);">Acasă →</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+  <script>
+    document.getElementById('contact-form')?.addEventListener('submit', function (e) {
+      e.preventDefault();
+      const name = document.getElementById('contact-name').value.trim();
+      const topic = document.getElementById('contact-topic').value;
+      const msg = document.getElementById('contact-message').value.trim();
+      if (!name || !msg) return;
+
+      const status = document.getElementById('contact-status');
+      status.style.display = 'block';
+      status.textContent = `Mulțumim, ${name}! Mesajul tău („${topic}”) a fost pregătit local. Pentru că site-ul rulează 100% gratuit fără server de email plătit, poți deschide clientul tău de email sau copia textul.`;
+
+      const subject = encodeURIComponent(`[AUTO CHECK RO] ${topic} - ${name}`);
+      const body = encodeURIComponent(msg);
+      window.location.href = `mailto:contact@autocheckro.example?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
